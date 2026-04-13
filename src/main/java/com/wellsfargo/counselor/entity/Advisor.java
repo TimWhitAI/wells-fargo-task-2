@@ -1,5 +1,5 @@
 package com.wellsfargo.counselor.entity;
-
+#initial build
 
 import jakarta.persistence.Column;
 import jakarta.persistence.Entity;
